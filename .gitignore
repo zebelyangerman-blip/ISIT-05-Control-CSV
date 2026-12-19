@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+*.tmp
+
+# Dataset licensing: keep Titanic CSVs local only
+data/titanic*.csv
+data/test.csv
